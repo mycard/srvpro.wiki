@@ -75,6 +75,4 @@ yes | xbuild /property:Configuration=Release
 ln -s bin/Release/WindBot.exe .
 ln -s ../ygopro/cards.cdb .
 cd ..
-
-
 </code></pre>
