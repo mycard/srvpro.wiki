@@ -63,7 +63,7 @@ cd ..
 
 git clone https://github.com/IceYGO/windbot
 cd windbot
-xbuild /property:Configuration=Release
+xbuild /property:Configuration=Release /property:TargetFrameworkVersion="v4.5" /property:TargetFrameworkVersion="v4.5"
 ln -s bin/Release/WindBot.exe .
 ln -s ../ygopro/cards.cdb .
 cd ..
