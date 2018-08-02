@@ -62,7 +62,7 @@ ln -s bin/release/ygopro ./
 strip ygopro
 cd ..
 
-git clone https://github.com/IceYGO/windbot
+git clone https://github.com/moecube/windbot
 cd windbot
 xbuild /property:Configuration=Release /property:TargetFrameworkVersion="v4.5"
 ln -s bin/Release/WindBot.exe .
