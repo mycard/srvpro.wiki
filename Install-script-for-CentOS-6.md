@@ -10,12 +10,6 @@ sudo npm install pm2 -g
 mkdir lib
 cd lib
 
-wget https://nchc.dl.sourceforge.net/project/p7zip/p7zip/16.02/p7zip_16.02_src_all.tar.bz2 --no-check-certificate
-tar jxvf p7zip_16.02_src_all.tar.bz2
-cd p7zip_16.02
-sudo make all3 install
-cd ..
-
 wget http://download.redis.io/releases/redis-stable.tar.gz --no-check-certificate
 tar xzfv redis-stable.tar.gz
 cd redis-stable
