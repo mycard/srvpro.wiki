@@ -26,7 +26,6 @@ cd ..
 git clone https://github.com/moecube/ygopro --branch=server --recursive
 cd ygopro/
 git submodule foreach git checkout master
-sed -i "s/std=c++14/std=c++1y/g" **/premake4.lua
 ~/premake5 gmake
 git checkout -f
 git submodule foreach git checkout -f
