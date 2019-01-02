@@ -1,4 +1,8 @@
 ```
+#!/bin/bash
+
+export PROCESS_COUNT=$(grep -c "processor" /proc/cpuinfo)
+
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
 sudo apt-get install -y apt-transport-https
 echo "deb http://download.mono-project.com/repo/ubuntu stable-xenial main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
@@ -13,7 +17,7 @@ cd lib
 wget http://download.redis.io/releases/redis-stable.tar.gz --no-check-certificate
 tar xzfv redis-stable.tar.gz
 cd redis-stable
-make
+make -j$PROCESS_COUNT
 sudo make install
 sudo cp -rf src/redis-server /usr/bin/
 cd ..
@@ -25,7 +29,7 @@ wget 'https://github.com/libevent/libevent/releases/download/release-2.0.22-stab
 tar xf libevent-2.0.22-stable.tar.gz
 cd libevent-2.0.22-stable/
 ./configure
-make
+make -j$PROCESS_COUNT
 sudo make install
 sudo ln -s /usr/local/lib/libevent-2.0.so.5 /usr/lib/libevent-2.0.so.5
 sudo ln -s /usr/local/lib/libevent-2.0.so.5 /usr/lib64/libevent-2.0.so.5
@@ -40,7 +44,7 @@ cd ygopro/
 git submodule foreach git checkout master
 ~/premake5 gmake
 cd build/
-make config=release
+make config=release -j$PROCESS_COUNT
 cd ..
 ln -s bin/release/ygopro ./
 strip ygopro
