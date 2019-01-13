@@ -7,7 +7,6 @@ sudo yum install epel-release yum-utils -y
 sudo rpm --import "http://keyserver.ubuntu.com/pks/lookup?op=get&search=0x3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF"
 curl https://download.mono-project.com/repo/centos7-stable.repo | sudo tee /etc/yum.repos.d/mono-centos7-stable.repo
 curl --silent --location https://rpm.nodesource.com/setup_10.x | sudo bash -
-sudo yum update -y
 sudo yum install nodejs git gcc gcc-c++ sqlite-devel readline-devel openssl-devel wget mono-complete -y
 sudo npm install pm2 -g
 
