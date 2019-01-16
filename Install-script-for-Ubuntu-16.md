@@ -7,7 +7,7 @@ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328
 sudo apt-get install -y apt-transport-https
 echo "deb http://download.mono-project.com/repo/ubuntu stable-xenial main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
 curl -sL https://deb.nodesource.com/setup_10.x | sudo bash -
-sudo apt-get install -y curl git build-essential libreadline-dev libsqlite3-dev libssl-dev mono-complete nodejs
+sudo apt-get install -y curl git build-essential libreadline-dev libsqlite3-dev libevent-dev mono-complete nodejs
 sudo npm install pm2 -g
 
 mkdir lib
@@ -23,18 +23,6 @@ cd ..
 
 wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha13/premake-5.0.0-alpha13-linux.tar.gz | tar zfx -
 cp -rf premake5 ~
-
-wget 'https://github.com/libevent/libevent/releases/download/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz' -O libevent-2.0.22-stable.tar.gz --no-check-certificate
-tar xf libevent-2.0.22-stable.tar.gz
-cd libevent-2.0.22-stable/
-./configure
-make -j$PROCESS_COUNT
-sudo make install
-sudo ln -s /usr/local/lib/libevent-2.0.so.5 /usr/lib/libevent-2.0.so.5
-sudo ln -s /usr/local/lib/libevent-2.0.so.5 /usr/lib64/libevent-2.0.so.5
-sudo ln -s /usr/local/lib/libevent_pthreads-2.0.so.5 /usr/lib/libevent_pthreads-2.0.so.5
-sudo ln -s /usr/local/lib/libevent_pthreads-2.0.so.5 /usr/lib64/libevent_pthreads-2.0.so.5
-cd ..
 
 cd ..
 
