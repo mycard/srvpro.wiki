@@ -4,19 +4,8 @@
 export PROCESS_COUNT=$(grep -c "processor" /proc/cpuinfo)
 
 sudo apt-get update
-sudo apt-get install -y curl wget git build-essential libreadline-dev libsqlite3-dev libssl1.0-dev mono-complete nodejs npm
+sudo apt-get install -y curl wget git build-essential libreadline-dev libsqlite3-dev libssl1.0-dev mono-complete nodejs npm redis
 sudo npm install pm2 -g
-
-mkdir lib
-cd lib
-
-wget http://download.redis.io/releases/redis-stable.tar.gz --no-check-certificate
-tar xzfv redis-stable.tar.gz
-cd redis-stable
-make -j$PROCESS_COUNT
-sudo make install
-sudo cp -rf src/redis-server /usr/bin/
-cd ..
 
 wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha12/premake-5.0.0-alpha12-linux.tar.gz | tar zfx -
 cp -rf premake5 ~
@@ -31,8 +20,6 @@ sudo ln -s /usr/local/lib/libevent-2.0.so.5 /usr/lib/libevent-2.0.so.5
 sudo ln -s /usr/local/lib/libevent-2.0.so.5 /usr/lib64/libevent-2.0.so.5
 sudo ln -s /usr/local/lib/libevent_pthreads-2.0.so.5 /usr/lib/libevent_pthreads-2.0.so.5
 sudo ln -s /usr/local/lib/libevent_pthreads-2.0.so.5 /usr/lib64/libevent_pthreads-2.0.so.5
-cd ..
-
 cd ..
 
 git clone https://github.com/moecube/ygopro --branch=server --recursive

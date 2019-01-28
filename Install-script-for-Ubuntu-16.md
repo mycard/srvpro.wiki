@@ -8,21 +8,8 @@ curl -sL https://deb.nodesource.com/setup_10.x | sudo bash -
 sudo apt-get install -y wget git build-essential libreadline-dev libsqlite3-dev libevent-dev mono-complete nodejs
 sudo npm install pm2 -g
 
-mkdir lib
-cd lib
-
-wget http://download.redis.io/releases/redis-stable.tar.gz --no-check-certificate
-tar xzfv redis-stable.tar.gz
-cd redis-stable
-make -j$PROCESS_COUNT
-sudo make install
-sudo cp -rf src/redis-server /usr/bin/
-cd ..
-
 wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha12/premake-5.0.0-alpha12-linux.tar.gz | tar zfx -
 cp -rf premake5 ~
-
-cd ..
 
 git clone https://github.com/moecube/ygopro --branch=server --recursive
 cd ygopro/
