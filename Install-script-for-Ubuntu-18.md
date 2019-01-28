@@ -4,7 +4,7 @@
 export PROCESS_COUNT=$(grep -c "processor" /proc/cpuinfo)
 
 sudo apt-get update
-sudo apt-get install -y curl git build-essential libreadline-dev libsqlite3-dev libssl1.0-dev mono-complete nodejs npm
+sudo apt-get install -y curl wget git build-essential libreadline-dev libsqlite3-dev libssl1.0-dev mono-complete nodejs npm
 sudo npm install pm2 -g
 
 mkdir lib
