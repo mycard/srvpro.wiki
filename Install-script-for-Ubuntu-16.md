@@ -3,7 +3,7 @@
 
 export PROCESS_COUNT=$(grep -c "processor" /proc/cpuinfo)
 
-sudo apt-get install -y apt-transport-https curl
+sudo apt-get install -y curl
 curl -sL https://deb.nodesource.com/setup_10.x | sudo bash -
 sudo apt-get install -y wget git build-essential libreadline-dev libsqlite3-dev libevent-dev mono-complete nodejs redis-server
 sudo npm install pm2 -g
