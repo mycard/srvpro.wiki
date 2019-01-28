@@ -22,7 +22,7 @@ sudo ln -s /usr/local/lib/libevent_pthreads-2.0.so.5 /usr/lib/libevent_pthreads-
 sudo ln -s /usr/local/lib/libevent_pthreads-2.0.so.5 /usr/lib64/libevent_pthreads-2.0.so.5
 cd ..
 
-git clone https://github.com/moecube/ygopro --branch=server --recursive
+git clone https://github.com/purerosefallen/ygopro --branch=server --recursive
 cd ygopro/
 git submodule foreach git checkout master
 ~/premake5 gmake
@@ -33,14 +33,14 @@ ln -s bin/release/ygopro ./
 strip ygopro
 cd ..
 
-git clone https://github.com/moecube/windbot
+git clone https://github.com/purerosefallen/windbot
 cd windbot
 xbuild /property:Configuration=Release /property:TargetFrameworkVersion="v4.5"
 ln -s bin/Release/WindBot.exe .
 ln -s ../ygopro/cards.cdb .
 cd ..
 
-git clone https://github.com/moecube/srvpro ygopro-server
+git clone https://github.com/mpurerosefallen/ygopro-server
 cd ygopro-server
 npm install
 ln -s ../ygopro .
