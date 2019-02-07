@@ -5,7 +5,7 @@ export PROCESS_COUNT=$(grep -c "processor" /proc/cpuinfo)
 
 sudo apt-get install -y curl
 curl -sL https://deb.nodesource.com/setup_10.x | sudo bash -
-sudo apt-get install -y wget git build-essential libreadline-dev libsqlite3-dev libevent-dev mono-complete nodejs redis-server
+sudo apt-get install -y wget git build-essential libreadline-dev libsqlite3-dev libevent-dev mono-complete nodejs redis-server p7zip-full
 sudo npm install pm2 -g
 
 wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha12/premake-5.0.0-alpha12-linux.tar.gz | tar zfx -
