@@ -7,7 +7,7 @@ sudo yum install epel-release yum-utils curl -y
 sudo rpm --import "http://keyserver.ubuntu.com/pks/lookup?op=get&search=0x3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF"
 curl https://download.mono-project.com/repo/centos7-stable.repo | sudo tee /etc/yum.repos.d/mono-centos7-stable.repo
 curl --silent --location https://rpm.nodesource.com/setup_10.x | sudo bash -
-sudo yum install wget nodejs git gcc gcc-c++ sqlite-devel readline-devel openssl-devel mono-complete redis -y
+sudo yum install -y wget nodejs git gcc gcc-c++ sqlite-devel readline-devel openssl-devel mono-complete redis p7zip p7zip-plugins
 sudo npm install pm2 -g
 
 wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha13/premake-5.0.0-alpha13-linux.tar.gz | tar zfx -
