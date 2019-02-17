@@ -40,7 +40,7 @@ ln -s bin/Release/WindBot.exe .
 ln -s ../ygopro/cards.cdb .
 cd ..
 
-git clone https://github.com/mpurerosefallen/ygopro-server
+git clone https://github.com/purerosefallen/ygopro-server
 cd ygopro-server
 npm install
 ln -s ../ygopro .
