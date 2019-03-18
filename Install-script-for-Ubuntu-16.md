@@ -31,7 +31,7 @@ cd ..
 
 git clone https://github.com/moecube/srvpro ygopro-server
 cd ygopro-server
-npm install
+npm ci
 ln -s ../ygopro .
 ln -s ../windbot .
 mkdir config
