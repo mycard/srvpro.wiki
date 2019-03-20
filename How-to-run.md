@@ -22,7 +22,7 @@ sudo systemctl enable redis-server
 sudo systemctl start redis # CentOS
 sudo systemctl enable redis
 ```
-## Via PM2
+### Via PM2
 
 ```
 pm2 start redis-server
