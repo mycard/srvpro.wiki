@@ -9,7 +9,7 @@ Running SRVPro with Docker could be very simple. Just install Docker with your p
 ```
 docker pull mycard/ygopro-server
 mkdir expansions config
-docker run -d -p 7911:7911 -p 7922:7922 -v $PWD/config:/ygopro-server/config -v $PWD/expansions:/ygopro-server/ygopro/expansions
+docker run -d -p 7911:7911 -p 7922:7922 -v $PWD/config:/ygopro-server/config -v $PWD/expansions:/ygopro-server/ygopro/expansions --name=ygopro-server --restart=always mycard/ygopro-server
 ```
 
 After a few seconds, you may enjoy your duel on port 7911.
