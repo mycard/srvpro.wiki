@@ -55,8 +55,8 @@ sudo systemctl disable firewalld
 Run the following command to unblock the ports used by SRVPro.
 
 ```
-sudo firewalld --zone=public --permanent --add-port=7911/tcp
-sudo firewalld --zone=public --permanent --add-port=7922/tcp
-sudo firewalld --zone=public --permanent --add-port=22/tcp
-sudo firewalld --reload
+sudo firewall-cmd --zone=public --permanent --add-port=7911/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=7922/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=22/tcp
+sudo firewall-cmd --reload
 ```
