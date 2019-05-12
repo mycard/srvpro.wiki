@@ -6,7 +6,7 @@ export PROCESS_COUNT=$(grep -c "processor" /proc/cpuinfo)
 sudo apt-get update
 sudo apt-get install -y curl wget git build-essential libreadline-dev libsqlite3-dev libssl1.0-dev mono-complete nodejs npm redis-server p7zip-full
 sudo npm install pm2 npm n -g
-sudo n latest
+sudo n 11
 
 wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha13/premake-5.0.0-alpha13-linux.tar.gz | tar zfx -
 cp -rf premake5 ~
