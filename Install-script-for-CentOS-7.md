@@ -6,29 +6,15 @@ export PROCESS_COUNT=$(grep -c "processor" /proc/cpuinfo)
 sudo yum install epel-release yum-utils curl -y
 sudo rpm --import "http://keyserver.ubuntu.com/pks/lookup?op=get&search=0x3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF"
 curl https://download.mono-project.com/repo/centos7-stable.repo | sudo tee /etc/yum.repos.d/mono-centos7-stable.repo
-curl --silent --location https://rpm.nodesource.com/setup_11.x | sudo bash -
-sudo yum install -y wget nodejs git gcc gcc-c++ sqlite-devel readline-devel openssl-devel mono-complete redis p7zip p7zip-plugins
+curl --silent --location https://rpm.nodesource.com/setup_12.x | sudo bash -
+sudo yum install -y wget nodejs git gcc gcc-c++ sqlite-devel readline-devel openssl-devel libevent-devel mono-complete redis p7zip p7zip-plugins
 sudo npm install pm2 -g
-
-wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha13/premake-5.0.0-alpha13-linux.tar.gz | tar zfx -
-cp -rf premake5 ~
-
-wget 'https://github.com/libevent/libevent/releases/download/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz' -O libevent-2.0.22-stable.tar.gz --no-check-certificate
-tar xf libevent-2.0.22-stable.tar.gz
-cd libevent-2.0.22-stable/
-./configure
-make -j$PROCESS_COUNT
-sudo make install
-sudo ln -s /usr/local/lib/libevent-2.0.so.5 /usr/lib/libevent-2.0.so.5
-sudo ln -s /usr/local/lib/libevent-2.0.so.5 /usr/lib64/libevent-2.0.so.5
-sudo ln -s /usr/local/lib/libevent_pthreads-2.0.so.5 /usr/lib/libevent_pthreads-2.0.so.5
-sudo ln -s /usr/local/lib/libevent_pthreads-2.0.so.5 /usr/lib64/libevent_pthreads-2.0.so.5
-cd ..
 
 git clone https://github.com/purerosefallen/ygopro --branch=server --recursive
 cd ygopro/
 git submodule foreach git checkout master
-~/premake5 gmake
+wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha13/premake-5.0.0-alpha13-linux.tar.gz | tar zfx -
+./premake5 gmake
 cd build/
 make config=release -j$PROCESS_COUNT
 cd ..
