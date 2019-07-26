@@ -1,6 +1,6 @@
 # SRVPro Plguins
 
-SRVPro also support plugins for extending its functions. Developing plugins for SRVPro is highly recommended.
+SRVPro also support plugins for extending its functions. Developing plugins for SRVPro is highly welcomed.
 
 ## How to use a plugin
 
