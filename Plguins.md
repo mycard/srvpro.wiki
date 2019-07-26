@@ -119,7 +119,9 @@ When making changes for the 6 variables below, remember to save them with `setti
 
 ### STOC and CTOS
 
-Instead of `ygopro.ctos_follow` and `ygopro.stoc_follow`, plugins should use functions like `ygopro.ctos_follow_before` and `ygopro.ctos_follow_after` instead. The functions end with `_before` would be handled before `ygopro.ctos_follow`, and the functions end with `_after` would be handled after it. eg.
+Instead of `ygopro.ctos_follow` and `ygopro.stoc_follow`, plugins should use functions like `ygopro.ctos_follow_before` and `ygopro.ctos_follow_after` instead. The functions end with `_before` would be handled before `ygopro.ctos_follow`, and the functions end with `_after` would be handled after it.
+
+Here is an example from the plugin `srvpro-deck-restrict`.
 
 ```js
 ygopro.ctos_follow_after("UPDATE_DECK", true, (buffer, info, client, server, datas) => {
