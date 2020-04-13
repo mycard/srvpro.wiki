@@ -1,3 +1,5 @@
+Deprecated. Using CentOS is not recommended.. You have to compile Lua 5.3 and GCC 5 or later from source.
+
 ```
 #!/bin/bash
 
