@@ -4,7 +4,7 @@
 export PROCESS_COUNT=$(grep -c "processor" /proc/cpuinfo)
 
 sudo apt-get update
-sudo apt-get install -y curl wget git build-essential libreadline-dev libsqlite3-dev libevent-dev mono-complete nodejs npm redis-server p7zip-full
+sudo apt-get install -y curl wget git build-essential libreadline-dev libsqlite3-dev libevent-dev mono-complete nodejs npm redis-server p7zip-full liblua5.3-dev
 sudo npm install pm2 npm n -g
 sudo n 12
 
