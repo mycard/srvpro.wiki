@@ -13,7 +13,7 @@ sudo npm install pm2 -g
 git clone https://github.com/moecube/ygopro --branch=server --recursive
 cd ygopro/
 git submodule foreach git checkout master
-wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha12/premake-5.0.0-alpha12-linux.tar.gz | tar zfx -
+wget -O - https://github.com/premake/premake-core/releases/download/v5.0.0-alpha14/premake-5.0.0-alpha14-linux.tar.gz | tar zfx -
 ./premake5 gmake
 cd build/
 make config=release -j$PROCESS_COUNT
