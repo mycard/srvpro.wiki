@@ -1,3 +1,5 @@
+Not tested and may be deprecated. Please upgrade system.
+
 ```
 #!/bin/bash
 
