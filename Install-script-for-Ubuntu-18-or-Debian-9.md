@@ -1,3 +1,5 @@
+Also works with Ubuntu 20.04 and Debian 10.
+
 ```
 #!/bin/bash
 
