@@ -1,5 +1,14 @@
 Deprecated. Using CentOS is not recommended.. You have to compile Lua 5.3 and GCC 5 or later from source.
 
+Building lua in C++:
+```bash
+cd lua-5.3.6
+make clean
+make linux CC="g++"
+make install
+ln -s /usr/local/lib/liblua.a /usr/local/lib/liblua5.3-c++.a
+```
+
 ```
 #!/bin/bash
 
