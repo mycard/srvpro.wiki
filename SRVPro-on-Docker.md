@@ -7,7 +7,6 @@ Our Docker image is at `git-registry.mycard.moe/mycard/srvpro`.
 Running SRVPro with Docker could be very simple. Just install Docker with your package manager and run the following commands.
 
 ```
-docker pull mycard/ygopro-server
 mkdir expansions config
 docker run -d -p 7911:7911 -p 7922:7922 -v $PWD/config:/ygopro-server/config -v $PWD/expansions:/ygopro-server/ygopro/expansions --name=ygopro-server --restart=always git-registry.mycard.moe/mycard/srvpro
 ```
