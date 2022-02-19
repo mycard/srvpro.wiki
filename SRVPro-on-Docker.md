@@ -1,6 +1,6 @@
 # SRVPro on Docker
 
-Our Docker image is at [https://hub.docker.com/r/mycard/ygopro-server](https://hub.docker.com/r/mycard/ygopro-server) on DockerHub.
+Our Docker image is at `git-registry.mycard.moe/mycard/srvpro`.
 
 ## Run with Docker
 
@@ -9,7 +9,7 @@ Running SRVPro with Docker could be very simple. Just install Docker with your p
 ```
 docker pull mycard/ygopro-server
 mkdir expansions config
-docker run -d -p 7911:7911 -p 7922:7922 -v $PWD/config:/ygopro-server/config -v $PWD/expansions:/ygopro-server/ygopro/expansions --name=ygopro-server --restart=always mycard/ygopro-server
+docker run -d -p 7911:7911 -p 7922:7922 -v $PWD/config:/ygopro-server/config -v $PWD/expansions:/ygopro-server/ygopro/expansions --name=ygopro-server --restart=always git-registry.mycard.moe/mycard/srvpro
 ```
 
 After a few seconds, you may enjoy your duel on port 7911.
