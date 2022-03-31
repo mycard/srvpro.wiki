@@ -4,7 +4,7 @@ Also works with Ubuntu 20.04 and Debian 10 or 11.
 #!/bin/bash
 
 sudo apt-get update
-sudo apt-get install -y curl wget git build-essential libreadline-dev libsqlite3-dev libevent-dev mono-complete nodejs npm redis-server p7zip-full liblua5.3-dev
+sudo apt-get install -y curl wget git build-essential libreadline-dev libsqlite3-dev libevent-dev mono-complete nodejs npm p7zip-full liblua5.3-dev
 sudo npm install pm2 npm n -g
 sudo n lts
 
