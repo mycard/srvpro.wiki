@@ -1,4 +1,4 @@
-Also works with Ubuntu 20.04 and Debian 10.
+Also works with Ubuntu 20.04 and Debian 10 or 11.
 
 ```
 #!/bin/bash
