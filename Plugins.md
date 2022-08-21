@@ -1,4 +1,4 @@
-# SRVPro Plguins
+# SRVPro Plugins
 
 SRVPro also support plugins for extending its functions. Developing plugins for SRVPro is highly welcomed.
 
@@ -20,7 +20,7 @@ You may directly install those plugins into your server, or take those plugins a
 * [https://github.com/purerosefallen/srvpro-pre-compat](https://github.com/purerosefallen/srvpro-pre-compat) A plugin for compating pre-release cards, allowing players with official cards or pre-release cards have no trouble dueling with each other.
 * [https://github.com/purerosefallen/srvpro-side-restrict](https://github.com/purerosefallen/srvpro-side-restrict) An SRVPro plguin, restricting changing side. This may be useful for specific tournaments.
 
-## Making your own plguins
+## Making your own plugins
 
 Making a plugin for SRVPro is very simple. You may make up an entire Node package, or write a single `js` file.
 
@@ -115,7 +115,7 @@ When making changes for the 6 variables below, remember to save them with `setti
 
 * `Cloud_replay_ids` All available cloud replay IDs.
 
-* `ROOM_all` An array storing all rooms. May be useful for roomlist-related plguins. Be aware that there would be null elements.
+* `ROOM_all` An array storing all rooms. May be useful for roomlist-related plugins. Be aware that there would be null elements.
 
 ### STOC and CTOS
 
