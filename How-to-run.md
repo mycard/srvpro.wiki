@@ -11,22 +11,8 @@ pm2 start WindBot.exe --interpreter=mono --name=windbot -- ServerMode=true Serve
 
 ## Start Redis
 
-If you enabled Cloud Replay, you have to enable Redis to save the cloud replays.
+Redis is deprecated. Use MySQL instead.
 
-### Via System Service
-
-```
-sudo systemctl start redis-server # Ubuntu or Debian
-sudo systemctl enable redis-server
-
-sudo systemctl start redis # CentOS
-sudo systemctl enable redis
-```
-### Via PM2
-
-```
-pm2 start redis-server
-```
 ## Start server
 
 For testing:
